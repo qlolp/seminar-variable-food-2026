@@ -363,3 +363,7 @@ Append-only. Формат заголовка не менять: `## [YYYY-MM-DD]
 ## [2026-11-05] lint | check_wiki.py после ingest 05.11
 
 `python3 .github/check_wiki.py` — OK: каркас, frontmatter, wikilinks. Новые страницы `sources/kuzbass-normy-pitaniya-198-2025.md`, `sources/kuzbass-normy-pitaniya-310-2025.md`, `entities/kuzbass.md` в каталоге. `raw/` чужих пакетов не менялся.
+
+## [2026-11-29] query | Как проверить выбор за столом
+
+Добавлено [дополнение к главе «Научные данные»](synthesis/vybor-za-stolom-pashley-2026.md): Pashley и соавт., 10.1111/ajag.70247. Отдельно отмечены результат первого раунда, ограничения и два показателя для пилота. Архивные тексты и печатные версии не менялись.

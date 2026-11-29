@@ -15,6 +15,7 @@ confidence: high
 
 ## Синтез и служебное
 
+- [[wiki/synthesis/vybor-za-stolom-pashley-2026]] — [Как проверить, что выбор за столом настоящий](synthesis/vybor-za-stolom-pashley-2026.md) — дополнение к научной главе и пилоту: Pashley и соавт., первый раунд Delphi
 - [[wiki/overview]] — [Обзор вариативного меню](overview.md) — живой синтез темы; обновлён после доклада v2
 - [[wiki/gaps]] — [Пробелы](gaps.md) — противоречия (закрытые в v2 — со следом), открытое после v2, что класть в raw дальше
 - [[wiki/log]] — [Журнал](log.md) — ingest / query / lint
