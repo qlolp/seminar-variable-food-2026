@@ -42,6 +42,10 @@ confidence: medium
 
 v2 не затирает ни канон [[wiki/sources/ne-prosto-nakormit]] — [«Не просто накормить»](ne-prosto-nakormit.md), ни первую редакцию. Она называет их ошибки по номерам (гл. 9) и держит слой времени для каждой ссылки.
 
+## Дополнения к докладу
+
+- [[wiki/synthesis/vybor-za-stolom-pashley-2026]] — [Как проверить, что выбор за столом настоящий](../synthesis/vybor-za-stolom-pashley-2026.md). Австралийское качественное исследование, 13.11.2026; вставка в главу «Научные данные».
+
 ## Что лежит в raw
 
 - [`doklad.md`](../../raw/sources/variativnoe-menu-doklad-2026-v2/doklad.md) — мастер-текст (pandoc; нумерация разделов ниже — по нему).
