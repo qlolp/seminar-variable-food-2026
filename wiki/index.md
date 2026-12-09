@@ -3,7 +3,7 @@ title: Каталог wiki
 type: index
 tags: [index]
 sources: []
-updated: 2026-11-05
+updated: 2026-12-09
 confidence: high
 ---
 
@@ -15,6 +15,7 @@ confidence: high
 
 ## Синтез и служебное
 
+- [[wiki/synthesis/dostupnost-bufeta-croydon-2026]] — [Доступность выбора при раздаче](synthesis/dostupnost-bufeta-croydon-2026.md) — отчёт по Croydon, охват по самоотчёту оператора и отдельный учёт выбора в зале и в комнате
 - [[wiki/synthesis/vybor-za-stolom-pashley-2026]] — [Как проверить, что выбор за столом настоящий](synthesis/vybor-za-stolom-pashley-2026.md) — дополнение к научной главе и пилоту: Pashley и соавт., первый раунд Delphi; Grand Cedar, наблюдение на раздаче
 - [[wiki/overview]] — [Обзор вариативного меню](overview.md) — живой синтез темы; обновлён после доклада v2
 - [[wiki/gaps]] — [Пробелы](gaps.md) — противоречия (закрытые в v2 — со следом), открытое после v2, что класть в raw дальше
