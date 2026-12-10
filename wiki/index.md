@@ -41,6 +41,8 @@ confidence: high
 
 ## Дома, люди, практики
 
+- [[wiki/entities/moseykovskiy-dso]] — [Мосейковский ДСО: зимнее меню и заявленный выбор](entities/moseykovskiy-dso.md) — Вологодская область, самоотчёт 09.12.2026; порядок выбора и охват не установлены
+
 - [[wiki/entities/serafimovskiy]] — [Серафимовский](entities/serafimovskiy.md) — мой дом; М1, заказ накануне; питание на аутсорсинге
 - [[wiki/entities/tesovyy-bereg]] — [Тесовый берег](entities/tesovyy-bereg.md) — площадка сессии; 44-ФЗ
 - [[wiki/entities/uspenskiy-pni]] — [Успенский ПНИ](entities/uspenskiy-pni.md) — М2 в 2024; «шведский стол» 2025–2026 (М3); первый по дате
