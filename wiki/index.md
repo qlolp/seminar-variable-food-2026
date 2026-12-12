@@ -15,6 +15,7 @@ confidence: high
 
 ## Синтез и служебное
 
+- [[wiki/synthesis/tekstura-vybor-i-fakt-2026]] — [Текстура, выбор и фактическое потребление](synthesis/tekstura-vybor-i-fakt-2026.md) — научное дополнение и три раздельных показателя для пилота
 - [[wiki/synthesis/vybor-za-stolom-pashley-2026]] — [Как проверить, что выбор за столом настоящий](synthesis/vybor-za-stolom-pashley-2026.md) — дополнение к научной главе и пилоту: Pashley и соавт., первый раунд Delphi; Grand Cedar, наблюдение на раздаче
 - [[wiki/overview]] — [Обзор вариативного меню](overview.md) — живой синтез темы; обновлён после доклада v2
 - [[wiki/gaps]] — [Пробелы](gaps.md) — противоречия (закрытые в v2 — со следом), открытое после v2, что класть в raw дальше
