@@ -6,7 +6,7 @@ sources:
   - raw/sources/ne-prosto-nakormit/doklad/главы/35_pilot90.md
   - raw/sources/ne-prosto-nakormit/doklad/главы/04_rezume.md
   - raw/sources/related/variabelnoe-menu-pni/chapters/19_roadmap.md
-updated: 2026-09-02
+updated: 2026-12-15
 confidence: high
 ---
 
@@ -31,3 +31,5 @@ confidence: high
 Свёрнутый пилот с причинами — результат управления, не позор.
 
 Дополнение к панели пилота: отдельно считать предложение доступного выбора и исполнение заказа, включая замены и отказы. См. [[wiki/synthesis/vybor-za-stolom-pashley-2026]] — [Как проверить, что выбор за столом настоящий](../synthesis/vybor-za-stolom-pashley-2026.md).
+
+Чтобы общий охват не скрывал отсутствие вариантов при назначенной текстуре, показывать эту группу отдельно. См. [[wiki/synthesis/dryandra-texture-choice-2026]] — [проверка выбора при назначенной текстуре](../synthesis/dryandra-texture-choice-2026.md).
