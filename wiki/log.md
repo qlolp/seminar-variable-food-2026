@@ -537,3 +537,7 @@ Append-only. Формат заголовка не менять: `## [YYYY-MM-DD]
 ## [2026-12-16] lint | check_wiki.py после ingest 16.12
 
 `python3 .github/check_wiki.py` — OK: каркас, frontmatter, wikilinks. Новые страницы `sources/barnaulskiy-dso-variativnoe-menu-2026-05-20.md` и `entities/barnaulskiy-dso.md` в каталоге. `git diff --check` без замечаний. PDF пересобран (pandoc 3.6.4, WeasyPrint 66, шрифты Literata и Golos Text; IBM Plex Sans в предыдущем PDF не был, в этот тоже не вшит). `raw/` чужих пакетов не менялся.
+
+## [2026-12-16] lint | Литературная правка доклада v2
+
+По просьбе автора от 16.12.2026 сжат связный текст `raw/sources/variativnoe-menu-doklad-2026-v2/doklad.md`: аннотация, дата актуальности, вводные главы 4, абзац о значении самарских закупок, метод хроники, выводы главы 4 и пункт 5 заключения. Повтор хроники снят; оговорки, дословные цитаты, числа, даты и ключи [1]–[241] оставлены. Новых фактов нет. Таблицы, список источников и глава 9 не переписывались. PDF и DOCX собраны заново (pandoc 3.6.4, WeasyPrint 66, Literata и Golos Text). `doklad.md` — 102 092 слова (было 104 882); PDF 329 с. (было 335); 241 источник. `python3 .github/check_wiki.py` — OK. SHA-256 PDF — `f8926680f7e6c8d21caf89089adb052e7d36ec1ea173a3a904edada8351cf963`. SHA-256 DOCX — `b9425cbd3473878443f1c8a150cce813c0f8381c68455cf2cd184fd7da8798c9`. Другие пакеты `raw/` не менялись. Страница источника доклада — короткая отметка, без переписывания статей wiki.
