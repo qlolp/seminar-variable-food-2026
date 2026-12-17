@@ -7,7 +7,7 @@ sources:
   - raw/sources/gossektor-obzor-2026-10-26-tips/text.md
   - raw/sources/gossektor-obzor-2026-10-26-tips/snapshots/mk-vologda-variativnoe-menyu-2026-07-04.txt
   - raw/sources/gossektor-obzor-2026-10-26-tips/snapshots/sobinka-lyubimye-vkusy-2026-09-25.txt
-updated: 2026-10-26
+updated: 2026-12-17
 confidence: medium
 ---
 
@@ -39,5 +39,7 @@ confidence: medium
 - Класс: самоотчёт. Не акт. SHA-256 HTML: `5a378b751e1fdd58d181a3c619188d336a912c0be56a9d1fc0027372c9beb137`.
 - Журнал проверки 19.10.2026 помечал новость как лежащую вне окна и «уже в корпусе». В главу 4 и в список источников она тогда не вносилась.
 - Это не строка географии о геронтологических центрах Владимирской области. Доклад v2: хроника п. 4.12, сводная 4.13, заключение п. 5; [183].
+
+Новость того же сайта от 23.09.2025 «Здоровое питание» прочитана 17.12.2026. Это другая публикация: названы Лакинское отделение и состав предложения. В этот слой она не переносится. [[wiki/sources/sobinskiy-dso-zdorovoe-pitanie-2025-09-23]] — [новость](sobinskiy-dso-zdorovoe-pitanie-2025-09-23.md); [[wiki/entities/sobinskiy-dso]] — [дом](../entities/sobinskiy-dso.md).
 
 Связи: [[wiki/concepts/lestnica-modelej]] — [М0–М5](../concepts/lestnica-modelej.md); [[wiki/concepts/lestnica-uchastiya]] — [участие](../concepts/lestnica-uchastiya.md); [[wiki/sources/variativnoe-menu-doklad-2026-v2]] — [доклад v2](variativnoe-menu-doklad-2026-v2.md); [[wiki/gaps]] — [gaps](../gaps.md) п. 59, 60.
