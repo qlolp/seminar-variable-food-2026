@@ -3,7 +3,7 @@ title: Каталог wiki
 type: index
 tags: [index]
 sources: []
-updated: 2026-11-05
+updated: 2026-12-17
 confidence: high
 ---
 
@@ -14,6 +14,8 @@ confidence: high
 Одна строка = одна страница. Wikilink канонический; рядом — github-ссылка.
 
 ## Синтез и служебное
+
+- [[wiki/synthesis/dostupnost-perekusa-2026]] — [Доступность выбора между приёмами пищи](synthesis/dostupnost-perekusa-2026.md) — кейс ARCH-05422 и отдельная проверка наличия, информирования и выдачи
 
 - [[wiki/synthesis/vybor-za-stolom-pashley-2026]] — [Как проверить, что выбор за столом настоящий](synthesis/vybor-za-stolom-pashley-2026.md) — дополнение к научной главе и пилоту: Pashley и соавт., первый раунд Delphi; Grand Cedar, наблюдение на раздаче
 - [[wiki/overview]] — [Обзор вариативного меню](overview.md) — живой синтез темы; обновлён после доклада v2
