@@ -3,7 +3,7 @@ title: Каталог wiki
 type: index
 tags: [index]
 sources: []
-updated: 2026-11-05
+updated: 2026-12-21
 confidence: high
 ---
 
@@ -57,7 +57,7 @@ confidence: high
 - [[wiki/entities/nurbaev-timur]] — [Нурбаев Т. А.](entities/nurbaev-timur.md) — со-модератор, директор Тесового берега
 - [[wiki/entities/seminar-2026]] — [Семинар 25–27.08.2026](entities/seminar-2026.md) — исторический повод канона, не продукт wiki
 - [[wiki/entities/pni-vs-dso]] — [ПНИ и ДСО](entities/pni-vs-dso.md) — разный правовой акцент стола
-- [[wiki/entities/spb-postanovlenie-1284]] — [Постановление СПб № 1284](entities/spb-postanovlenie-1284.md) — нормы Петербурга; с 01.01.2026 в ред. ПП № 507; тарифы 1366-р / 1155-р
+- [[wiki/entities/spb-postanovlenie-1284]] — [Постановление СПб № 1284](entities/spb-postanovlenie-1284.md) — нормы Петербурга; с 01.01.2026 в ред. ПП № 507; тарифы 1366-р / 1155-р / 989-р
 
 ## Законы и акты
 
