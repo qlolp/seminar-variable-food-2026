@@ -4,7 +4,7 @@ type: source
 tags: [источник, алтайский-край, практика, самоотчёт, локальная-форма]
 sources:
   - raw/sources/gossektor-obzor-2026-11-02/
-updated: 2026-12-16
+updated: 2026-12-23
 confidence: high
 ---
 
@@ -21,3 +21,5 @@ confidence: high
 Снимки: [`raw/sources/gossektor-obzor-2026-11-02/`](../../raw/sources/gossektor-obzor-2026-11-02/). Доклад v2: хроника п. 4.12, сводная 4.13, источники [194–199]. Пробелы: [gaps](../gaps.md), п. 64 и 65. Самарское извещение 0142200001326016688 не внесено: ЕИС не открылась, ТЗ не читалось.
 
 16.12.2026 к тому же Барнаульскому дому прочитана новость учреждения от 20.05.2026. Абзац выше о фразе amic.ru не переписывается: это другой источник. [[wiki/sources/barnaulskiy-dso-variativnoe-menu-2026-05-20]] — [новость](barnaulskiy-dso-variativnoe-menu-2026-05-20.md); [[wiki/entities/barnaulskiy-dso]] — [дом](../entities/barnaulskiy-dso.md).
+
+23.12.2026 к тому же Пещерскому дому прочитана новость учреждения от 17.03.2026. Абзац выше о приказах № 90-а и № 90-6 не переписывается: рассказ о салатах, который 02.11.2026 не открыли, — другой источник. На обеде одно первое и одно второе; выбор «из нескольких вариантов» назван только для салатов; число вариантов не названо. Приложение-меню по-прежнему не опубликовано. [[wiki/sources/altai-peshcherskiy-dso-obed-salaty-2026-03-17]] — [новость](altai-peshcherskiy-dso-obed-salaty-2026-03-17.md); [[wiki/entities/peshcherskiy-dso]] — [дом](../entities/peshcherskiy-dso.md).
