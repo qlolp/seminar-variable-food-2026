@@ -20,7 +20,7 @@ confidence: high
 - [[wiki/gaps]] — [Пробелы](gaps.md) — противоречия (закрытые в v2 — со следом), открытое после v2, что класть в raw дальше
 - [[wiki/log]] — [Журнал](log.md) — ingest / query / lint
 
-- [[wiki/synthesis/proverka-lista-ocenki-menu-bartrim]] — [Как проверить сам лист оценки меню](synthesis/proverka-lista-ocenki-menu-bartrim.md) — обзор 17 форм и сверка согласия проверяющих перед пилотом
+- [[wiki/synthesis/proverka-lista-ocenki-menu-bartrim]] — [Как проверить сам лист оценки меню](synthesis/proverka-lista-ocenki-menu-bartrim.md) — обзор 17 форм, сверка заполнения и разбор причин непредложенного выбора
 
 ## Понятия
 
