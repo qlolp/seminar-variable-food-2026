@@ -24,7 +24,7 @@ confidence: high
 
 - [[wiki/concepts/variativnost]] — [Вариативность](concepts/variativnost.md) — два варианта в момент еды; не цикл и не таблица замен
 - [[wiki/concepts/lestnica-modelej]] — [Модели М0–М5](concepts/lestnica-modelej.md) — технология раздачи; российский старт М1–М2
-- [[wiki/concepts/lestnica-uchastiya]] — [Ступени участия](concepts/lestnica-uchastiya.md) — другая ось 0–5; не склеивать с моделями
+- [[wiki/concepts/lestnica-uchastiya]] — [Ступени участия](concepts/lestnica-uchastiya.md) — другая ось 0–5; не склеивать с моделями; проверка охвата голоса жителей
 - [[wiki/concepts/pary-ekvivalentov]] — [Пары эквивалентов](concepts/pary-ekvivalentov.md) — второй вариант без второй кухни
 - [[wiki/concepts/fiktivnaya-variativnost]] — [Фиктивная вариативность](concepts/fiktivnaya-variativnost.md) — положение есть, вчерашнего выбора нет
 - [[wiki/concepts/pravo-na-vybor]] — [Право на выбор](concepts/pravo-na-vybor.md) — запрета нет, ежедневного права на два вторых тоже нет
