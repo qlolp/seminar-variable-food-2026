@@ -591,3 +591,17 @@ Append-only. Формат заголовка не менять: `## [YYYY-MM-DD]
 ## [2026-12-23] lint | check_wiki.py после ingest 23.12
 
 `python3 .github/check_wiki.py` — OK: каркас, frontmatter, wikilinks. Новые страницы `sources/altai-peshcherskiy-dso-obed-salaty-2026-03-17.md` и `entities/peshcherskiy-dso.md` в каталоге. `git diff --check` без замечаний. PDF пересобран (pandoc 3.6.4, WeasyPrint 66, шрифты Literata и Golos Text). `raw/` чужих пакетов не менялся.
+
+## [2026-12-24] ingest | Новости Барнаульского дома 01.12.2026 и Мосейсковского дома 11.03.2026
+
+Положено: `raw/sources/altai-barnaulskiy-dso-variativnoe-pitanie-2026-12-01/` и `raw/sources/vologda-moseyskovskiy-dso-variativnoe-pitanie-2026-03-11/` — HTML, README, `text.md`, SHA256SUMS. Барнаул: HTTP 200, 47 079 байт, SHA-256 `ec226e7d0b8c4f8897f92b68f876df0aad7d66dde4faf045352353a7670fa5e0`. Мосейсково: HTTP 200, 161 013 байт, SHA-256 `1cf9f38f2dc816a3ccdb098455760c3b7857e68cca4dd4345741b1583876d310`. Прежние пакеты `raw/` не менялись, в том числе слой Барнаула 20.05.2026. Имен проживающих нет. Файлы фотографий в пакеты не клались.
+
+Класс обоих текстов — самоотчёт учреждения. Не норма, не акт края или области и не позиция Минтруда России. Барнаул 01.12.2026: завтрак — каша из трёх; обед — гарниры, напитки, мясо и выпечка; полдник — яблоко или запеченный фрукт, второй вариант увязан с переносимостью. Слой 20.05.2026 не затирался. Мосейсковский / Мосейковский дом: видимая дата 11.03.2026, URL 19.03.2026; шапка и подвал пишут имя по-разному. Не Красавинский и не Вологодский дом. На начальном этапе выбор второго на обед; в меню этого дня два основных блюда; к ужину выбор выпечки. Момент выбора у обоих домов не назван. П. 69 и 70 открыты. П. 64, 59 и 63 не закрыты. П. 44 не сужен. Модель М0–М5 не ставится.
+
+Создано: `sources/altai-barnaulskiy-dso-variativnoe-pitanie-2026-12-01.md`, `sources/vologda-moseyskovskiy-dso-variativnoe-pitanie-2026-03-11.md`, `entities/moseyskovskiy-dso.md`. Обновлены `entities/barnaulskiy-dso.md` (слой 01.12.2026 без затирания 20.05.2026), overview, index, gaps, лестницы моделей и участия, страница проверки 02.11.2026, страница новости Барнаула 20.05.2026, страница доклада v2.
+
+Доклад v2: ключи [245] и [246]. Ключи [1]–[244] не сдвигались. Строки списка [1]–[244] совпали с head `9933e11`. `doklad.md` — 105 251 слово (было 103 711); PDF 345 с. (было 341); 246 источников. Единственный числовой токен с меньшей частотой — `23.12.2026` (10 → 9). Ссылки [n] в markdown не потеряны. PDF и DOCX против markdown: потерянных ссылок [n] нет; в PDF на месте все 246 записей списка. SHA-256 PDF — `4bf573daf45bb661b9b86b4f08dd9bfee3a0b5c9c4f8b1f334f55e119ae59974`. SHA-256 DOCX — `7a946e64a2faf53361b440878aa96bebd512117633d576cc453a6c1d74d7d40e`.
+
+## [2026-12-24] lint | check_wiki.py после ingest 24.12
+
+`python3 .github/check_wiki.py` — OK: каркас, frontmatter, wikilinks. Новые страницы `sources/altai-barnaulskiy-dso-variativnoe-pitanie-2026-12-01.md`, `sources/vologda-moseyskovskiy-dso-variativnoe-pitanie-2026-03-11.md` и `entities/moseyskovskiy-dso.md` в каталоге. `git diff --check` без замечаний. PDF пересобран (pandoc 3.6.4, WeasyPrint 66, шрифты Literata и Golos Text). `raw/` чужих пакетов не менялся.
