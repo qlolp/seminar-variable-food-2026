@@ -25,4 +25,6 @@ confidence: medium
 
 Это не фраза amic.ru от 23.10.2026. Тот текст — пересказ о «вариативном сбалансированном питании» в учреждениях края ([проверка 02.11](gossektor-obzor-2026-11-02.md)). Два источника не сливаются и противоречием не объявляются.
 
+24.12.2026 прочитана другая новость того же учреждения, от 01.12.2026. Этот слой не переписывается: другая дата, другой адрес страницы, другой состав. [[wiki/sources/altai-barnaulskiy-dso-variativnoe-pitanie-2026-12-01]] — [новость 01.12.2026](altai-barnaulskiy-dso-variativnoe-pitanie-2026-12-01.md).
+
 Связи: [[wiki/entities/barnaulskiy-dso]] — [Барнаульский дом](../entities/barnaulskiy-dso.md); [[wiki/concepts/variativnost]] — [вариативность](../concepts/variativnost.md); [[wiki/gaps]] — [пробел 64](../gaps.md).
