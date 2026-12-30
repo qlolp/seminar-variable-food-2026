@@ -32,7 +32,7 @@ confidence: high
 - [[wiki/concepts/disfagiya]] — [Дисфагия](concepts/disfagiya.md) — выбор внутри текстуры; кухня не назначает
 - [[wiki/concepts/lekarstva-i-eda]] — [Лекарства и еда](concepts/lekarstva-i-eda.md) — пять правил таблицы врача
 - [[wiki/concepts/tri-otkaza]] — [Три отказа](concepts/tri-otkaza.md) — три подряд → врач сегодня
-- [[wiki/concepts/chetyre-kanala-voli]] — [Четыре канала воли](concepts/chetyre-kanala-voli.md) — показ, тарелка, биография, близкие
+- [[wiki/concepts/chetyre-kanala-voli]] — [Четыре канала воли](concepts/chetyre-kanala-voli.md) — показ, тарелка, биография, близкие; как учитывать предпочтение о способе помощи
 - [[wiki/concepts/pilot-90]] — [Пилот 90 дней](concepts/pilot-90.md) — одно отделение; исполнимость, не РКИ
 - [[wiki/concepts/noch-interval]] — [Ночной интервал](concepts/noch-interval.md) — цель ≤13 ч, не норма СанПиН
 - [[wiki/concepts/sanpin-perekhod-2026]] — [Переход СанПиН](concepts/sanpin-perekhod-2026.md) — 4282-26 с 01.09.2026; журналы августа не переписывать
