@@ -619,3 +619,17 @@ Append-only. Формат заголовка не менять: `## [YYYY-MM-DD]
 ## [2026-12-30] lint | check_wiki.py после ingest 30.12
 
 `python3 .github/check_wiki.py` — OK: каркас, frontmatter, wikilinks. Новые страницы `sources/tyumen-yarkovskiy-dso-variativnoe-menu-2026-12-18.md` и `entities/yarkovskiy-dso.md` в каталоге. `git diff --check` без замечаний. PDF пересобран (pandoc 3.6.4, WeasyPrint 66, шрифты Literata и Golos Text). `raw/` чужих пакетов не менялся.
+
+## [2026-12-31] ingest | Новости Вологодского ДСО 16.02.2026 и Михайловского ДСО 10.07.2025
+
+Положено: `raw/sources/vologda-vologodskiy-dso-variativnoe-pitanie-zavtrak-2026-02-16/` и `raw/sources/ryazan-mikhaylovskiy-dso-variativnoe-pitanie-2025-07-10/` — `snapshot.txt`, README, `text.md`. Вологда: снимок внешнего чтения, 1 682 байт, SHA-256 `ac6351de27054ba24582e2141bfe4452724267284349962a3992bae91921f08c`. Михайловский: снимок внешнего чтения, 847 байт, SHA-256 `31bb33e866bc61d5549689ccbeb6dd113178bc10a19d512bb0eaa9988beedb34`. Прежние пакеты `raw/` не менялись, кроме точечного дополнения доклада v2. Имен проживающих нет. Файлы фотографий в пакеты не клались.
+
+Класс обоих текстов — самоотчёт. Не норма, не акт области и не позиция Минтруда России. Вологодский ДСО, 16.02.2026: на отделении интенсивного ухода и активного наблюдения №1 на завтрак одна из двух каш на выбор, в дополнение бутерброд, яйцо. Слой портала 28.10.2026 не затирался. Момент, обед, ужин, охват остальных отделений и неговорящие не названы. Михайловский ДСО, 10.07.2025: вводится вариативное питание; к выбору первые блюда и напитки. Число вариантов и момент не названы. ОПФ сверх текста не восстановлена. Это не восемь организаций Касимовского и Ряжского районов. П. 63 сужен, не закрыт. П. 61 по восьми организациям не закрыт. П. 72 и 73 открыты. П. 44 не сужен. Модель М0–М5 не ставится.
+
+Создано: `sources/vologda-vologodskiy-dso-variativnoe-pitanie-zavtrak-2026-02-16.md`, `sources/ryazan-mikhaylovskiy-dso-variativnoe-pitanie-2025-07-10.md`, `entities/vologodskiy-dso.md`, `entities/mikhaylovskiy-dso.md`. Обновлены overview, index, gaps (п. 44, 61, 63, 72, 73), лестницы моделей и участия, страницы проверок 27.10 и 29.10 (ссылкой, прежний текст сохранён), страница Мосейсковского дома (ссылка на соседний дом), страница доклада v2.
+
+Доклад v2: ключи [248] и [249]. Ключи [1]–[247] не сдвигались. Строки списка [1]–[247] совпали с head `0c3c066`. `doklad.md` — 107 432 слова (было 106 286); PDF 350 с. (было 347); 249 источников. Единственный числовой токен с меньшей частотой — `30.12.2026`. Ссылки [n] в markdown не потеряны. PDF и DOCX против markdown: потерянных ссылок [n] нет; в PDF на месте все 249 записей списка. SHA-256 PDF — `f2a5e0aaa19b29b33bc3bd32c8924f662f70f305dbe5387009b74c077e745667`. SHA-256 DOCX — `41e962b33bba591b80e46b4b1dce4ef24484a3ff0cdbc7ed3719701bbfc030e8`.
+
+## [2026-12-31] lint | check_wiki.py после ingest 31.12
+
+`python3 .github/check_wiki.py` — OK: каркас, frontmatter, wikilinks. Новые страницы `sources/vologda-vologodskiy-dso-variativnoe-pitanie-zavtrak-2026-02-16.md`, `sources/ryazan-mikhaylovskiy-dso-variativnoe-pitanie-2025-07-10.md`, `entities/vologodskiy-dso.md` и `entities/mikhaylovskiy-dso.md` в каталоге. `git diff --check` без замечаний. PDF пересобран (pandoc 3.6.4, WeasyPrint 66, шрифты Literata и Golos Text). `raw/` чужих пакетов не менялся, кроме доклада v2.
