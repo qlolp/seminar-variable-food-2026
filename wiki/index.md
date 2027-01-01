@@ -3,7 +3,7 @@ title: Каталог wiki
 type: index
 tags: [index]
 sources: []
-updated: 2026-11-05
+updated: 2026-12-08
 confidence: high
 ---
 
@@ -93,6 +93,7 @@ confidence: high
 - [[wiki/sources/kuzbass-normy-pitaniya-198-2025]] — [Кузбасс № 198](sources/kuzbass-normy-pitaniya-198-2025.md) — нормы стационара от 28.07.2025; строки 38–40 по мед. показаниям, СБКС 27/27 г; о выборе молчит; pravo.gov — HTTP 500
 - [[wiki/sources/kuzbass-normy-pitaniya-310-2025]] — [Кузбасс № 310](sources/kuzbass-normy-pitaniya-310-2025.md) — нормы полустационара от 28.11.2025, с 01.01.2026; о выборе молчит; строка СБКС при просмотре не найдена
 - [[wiki/sources/mosobl-20rv-108-2026]] — [МО № 20РВ-108](sources/mosobl-20rv-108-2026.md) — нормы питания государственных организаций соцобслуживания Московской обл. с 01.01.2027 (в т. ч. для страдающих психическими заболеваниями); о выборе молчит
+- [[wiki/synthesis/mosobl-20rv-224-2026]] — [Подмосковье: нормы питания на 2027 год](synthesis/mosobl-20rv-224-2026.md) — поправки № 20РВ-224; продуктовые нормы не доказывают выбор блюда
 - [[wiki/sources/spb-normativy-socpitanie-2025-43-r]] — [Нормативы соцпитания СПб 2025 (43-р)](sources/spb-normativy-socpitanie-2025-43-r.md) — бюджетный норматив ниже тарифа на 48–55 руб.; разница ПНИ по СБКС 86,45
 - [[wiki/sources/spb-normativy-socpitanie-2027-57-r]] — [Нормативы соцпитания СПб 2027 (57-р)](sources/spb-normativy-socpitanie-2027-57-r.md) — КЭПиСП, 29.05.2026; ПНИ и ДСО одной строкой, разница с/без СБКС 38,00 руб.
 - [[wiki/sources/spb-normativy-socpitanie-2026-42-r]] — [Нормативы соцпитания СПб 2026 (42-р)](sources/spb-normativy-socpitanie-2026-42-r.md) — КЭПиСП, текст 14.05.2025; разница ПНИ 84,26 руб.; № 266-р не прочитан
